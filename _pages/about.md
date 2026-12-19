@@ -35,8 +35,7 @@ classes: wide
         <!-- Institute logo will go here -->
         <img src="/images/institutions/KU-Leuven-logo.png"
      alt="KU Leuven"
-     class="institution-logo">
-
+     class="institution-logo ku-leuven-logo">
       </div>
 
 
