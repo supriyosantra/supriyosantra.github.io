@@ -63,11 +63,6 @@ classes: wide
     </div>
 
 
-
-
-  <div class="about-timeline">
-
-
     <!-- RESEARCH ASSOCIATE -->
 
     <div class="about-timeline-item">
@@ -299,7 +294,7 @@ classes: wide
   <div class="section-kicker">
      SELECTED AWARDS AND FELLOWSHIPS
   </div>
-  
+
   <div class="recognition-grid">
 
 
