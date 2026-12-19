@@ -2510,8 +2510,10 @@ html[data-theme="dark"] #theme-toggle i {
   -webkit-text-fill-color: #9BB9D6 !important;
 }
 .ku-leuven-logo {
-  width: 130px !important;
+  width: 110px !important;
   height: 65px !important;
   max-height: none;
+  padding: 8px;
   object-fit: contain;
+  box-sizing: border-box;
 }
