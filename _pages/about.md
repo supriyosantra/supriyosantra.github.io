@@ -23,6 +23,47 @@ classes: wide
   <div class="section-kicker">
      RESEARCH EXPERIENCE
   </div>
+<div class="about-timeline">
+
+
+    <!-- RESEARCH ASSOCIATE -->
+
+    <div class="about-timeline-item">
+
+      <div class="about-timeline-marker">
+
+        <!-- Institute logo will go here -->
+        <img src="/images/institutions/iacs.png"
+     alt="Indian Association for the Cultivation of Science"
+     class="institution-logo">
+
+      </div>
+
+
+      <div class="about-timeline-content">
+
+        <div class="timeline-date">
+          JAN 2026 — PRESENT
+        </div>
+
+        <h3>Research Associate</h3>
+
+        <p class="timeline-place">
+          Indian Association for the Cultivation of Science
+          <span>·</span>
+          Kolkata, India
+        </p>
+
+        <p>
+          Excitonic models for excited states of aggregates and ML dynamics for long time scale dynamics, Quantum Computing
+        </p>
+
+      </div>
+
+    </div>
+
+
+
 
   <div class="about-timeline">
 
