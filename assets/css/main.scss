@@ -2511,9 +2511,8 @@ html[data-theme="dark"] #theme-toggle i {
 }
 .ku-leuven-logo {
   width: 110px !important;
-  height: 65px !important;
+  height: auto !important;
   max-height: none;
-  padding: 8px;
+  padding: 0;
   object-fit: contain;
-  box-sizing: border-box;
 }
