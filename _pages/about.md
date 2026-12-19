@@ -33,8 +33,8 @@ classes: wide
       <div class="about-timeline-marker">
 
         <!-- Institute logo will go here -->
-        <img src="/images/institutions/iacs.png"
-     alt="Indian Association for the Cultivation of Science"
+        <img src="/images/institutions/KU-Leuven-logo.png"
+     alt="KU Leuven"
      class="institution-logo">
 
       </div>
@@ -43,19 +43,19 @@ classes: wide
       <div class="about-timeline-content">
 
         <div class="timeline-date">
-          JAN 2026 — PRESENT
+          JAN 2027 — 
         </div>
 
-        <h3>Research Associate</h3>
+        <h3>Postdoctoral Researcher</h3>
 
         <p class="timeline-place">
-          Indian Association for the Cultivation of Science
+          KU Leuven
           <span>·</span>
-          Kolkata, India
+          Leuven, Belgium
         </p>
 
         <p>
-          Excitonic models for excited states of aggregates and ML dynamics for long time scale dynamics, Quantum Computing
+          Theoretical modeling of electron-induced chemical reactions
         </p>
 
       </div>
@@ -85,7 +85,7 @@ classes: wide
       <div class="about-timeline-content">
 
         <div class="timeline-date">
-          JAN 2026 — PRESENT
+          JAN 2026 — DEC 2026
         </div>
 
         <h3>Research Associate</h3>
